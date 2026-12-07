@@ -1,3 +1,9 @@
+/* Polices hebergees avec le site (licence SIL Open Font License, voir polices/). */
+@font-face { font-family: "Playfair Display"; font-style: normal; font-weight: 600; font-display: swap; src: url("polices/playfair-display-600.woff2") format("woff2"); }
+@font-face { font-family: Poppins; font-style: normal; font-weight: 400; font-display: swap; src: url("polices/poppins-400.woff2") format("woff2"); }
+@font-face { font-family: Poppins; font-style: normal; font-weight: 500; font-display: swap; src: url("polices/poppins-500.woff2") format("woff2"); }
+@font-face { font-family: Poppins; font-style: normal; font-weight: 600; font-display: swap; src: url("polices/poppins-600.woff2") format("woff2"); }
+
 /* Syllabus EPEC Gaspard : meme identite que ecole-guichard.fr (Playfair, Poppins, rose). */
 :root {
   --rose: #BA5F99;
