@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anglais · CAP Esthétique · Syllabus EPEC Gaspard</title>
+  <link rel="stylesheet" href="../style.css?v=5">
+</head>
+<body>
+  <header class="bandeau">
+    <div class="cadre">
+      <a class="ecole" href="../">EPEC Gaspard</a>
+      <span class="rubrique">Syllabus</span>
+    </div>
+  </header>
+
+  <div class="cadre page">
+    <nav class="sommaire" aria-label="Sommaire">
+      <a href="#objectifs">Objectifs</a>
+      <a href="#programme">Programme</a>
+      <a href="#suivi">Suivi des heures</a>
+    </nav>
+
+    <main>
+      <p class="fil"><a href="../">Syllabus</a> / <a href="./">CAP Esthétique Cosmétique Parfumerie</a></p>
+      <h1>Anglais</h1>
+
+      <dl class="reperes">
+        <div><dt>Année</dt><dd>2026-2027</dd></div>
+        <div><dt>Durée</dt><dd>25 heures</dd></div>
+        <div><dt>Modalité</dt><dd>Présentiel</dd></div>
+        <div><dt>Niveau attendu</dt><dd>A2</dd></div>
+      </dl>
+
+      <section class="rubrique-bloc" id="objectifs">
+        <h2>Objectifs</h2>
+        <p>Communiquer en anglais dans les situations de la vie quotidienne et de la vie professionnelle, au niveau A2 du Cadre européen commun de référence pour les langues, niveau attendu à l'examen du CAP.</p>
+        <p>Cinq activités langagières sont travaillées :</p>
+        <ul class="liste">
+          <li>compréhension de l'oral ;</li>
+          <li>expression orale en continu ;</li>
+          <li>expression orale en interaction ;</li>
+          <li>compréhension de l'écrit ;</li>
+          <li>expression écrite.</li>
+        </ul>
+      </section>
+
+      <section class="rubrique-bloc" id="programme">
+        <h2>Programme</h2>
+
+        <div class="module">
+          <div class="module__num">01</div>
+          <div>
+            <h3>La vie quotidienne, personnelle, sociale et citoyenne</h3>
+            <ol>
+              <li>Entrer en communication avec un interlocuteur étranger <span>Saluer, se présenter, engager et maintenir l'échange, prendre congé</span></li>
+              <li>Comprendre et utiliser les expressions simples de la vie quotidienne <span>Accepter, refuser, remercier</span></li>
+              <li>Comprendre une annonce, un message, des données chiffrées usuelles</li>
+              <li>Suivre des indications simples et en donner</li>
+              <li>Demander et comprendre des renseignements pratiques <span>Emploi du temps, rendez-vous, horaires, itinéraire</span></li>
+              <li>Donner des informations sur soi et son environnement, à l'oral ou à l'écrit</li>
+              <li>Comprendre un écrit bref et y répondre <span>Lettre, courriel, carte postale</span></li>
+              <li>Exprimer des idées, des préférences et des choix personnels</li>
+              <li>Reconnaître les grands traits des pays de langue anglaise <span>Vie quotidienne, géographie, culture</span></li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="module">
+          <div class="module__num">02</div>
+          <div>
+            <h3>La vie professionnelle</h3>
+            <ol>
+              <li>Accueillir un client ou un fournisseur <span>En face à face ou au téléphone</span></li>
+              <li>Présenter ses collaborateurs et ses interlocuteurs</li>
+              <li>Identifier la nature et l'objet d'un document professionnel</li>
+              <li>Identifier et comprendre des consignes de sécurité</li>
+              <li>Remplir un formulaire</li>
+              <li>Noter une demande de rendez-vous, une commande simple</li>
+              <li>Reformuler et préciser une information simple <span>Date, rendez-vous, consigne</span></li>
+              <li>Rédiger des écrits brefs <span>Note, aide-mémoire, texto</span></li>
+              <li>Décrire un objet de son domaine professionnel</li>
+              <li>Décrire brièvement son activité professionnelle et son rôle au sein d'une équipe</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="rubrique-bloc" id="suivi">
+        <h2>Suivi des heures</h2>
+        <p>Une heure par semaine de cours.</p>
+        <table class="suivi">
+          <thead>
+            <tr>
+              <th scope="col">Période</th>
+              <th scope="col">Semaines de cours</th>
+              <th scope="col">Heures prévues</th>
+              <th scope="col">Heures réalisées</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Semestre 1 <span>Du 1<sup>er</sup> septembre 2026 au 18 janvier 2027</span></th>
+              <td>13</td>
+              <td>13 h</td>
+              <td data-realise="semestre1">–</td>
+            </tr>
+            <tr>
+              <th scope="row">Semestre 2 <span>À partir du 19 janvier 2027</span></th>
+              <td>12</td>
+              <td>12 h</td>
+              <td data-realise="semestre2">–</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th scope="row">Année</th>
+              <td>25</td>
+              <td>25 h</td>
+              <td data-realise="total">–</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+
+      <p class="pied">Mise à jour : 7 décembre 2026</p>
+    </main>
+  </div>
+
+  <script src="anglais-heures.js"></script>
+  <script>
+    (function () {
+      var heures = window.HEURES_REALISEES || {};
+      var total = 0;
+      var saisie = false;
+      function ecrire(cle, valeur) {
+        document.querySelector('[data-realise="' + cle + '"]').textContent = String(valeur).replace('.', ',') + ' h';
+      }
+      ['semestre1', 'semestre2'].forEach(function (cle) {
+        var valeur = heures[cle];
+        if (typeof valeur === 'number' && isFinite(valeur)) {
+          ecrire(cle, valeur);
+          total += valeur;
+          saisie = true;
+        }
+      });
+      if (saisie) { ecrire('total', Math.round(total * 100) / 100); }
+    })();
+  </script>
+</body>
+</html>
