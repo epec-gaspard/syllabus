@@ -77,6 +77,16 @@ a { color: var(--rose-fonce); text-underline-offset: 3px; }
 .module li::before { content: counter(seq); position: absolute; left: 0; top: 0; width: 20px; font-size: .82rem; font-weight: 600; color: var(--doux); line-height: 2.05; }
 .module li span { display: block; font-size: .92rem; line-height: 1.55; color: var(--texte); }
 
+/* Suivi des heures */
+.suivi { width: 100%; margin-top: 18px; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.suivi th, .suivi td { padding: 14px 12px; border-top: 1px solid var(--trait); text-align: right; vertical-align: top; color: var(--encre); font-weight: 400; }
+.suivi th:first-child { padding-left: 0; text-align: left; }
+.suivi th:last-child, .suivi td:last-child { padding-right: 0; }
+.suivi thead th { padding-top: 0; padding-bottom: 10px; border-top: 0; vertical-align: bottom; font-size: .74rem; letter-spacing: .1em; text-transform: uppercase; color: var(--doux); }
+.suivi tbody th { font-weight: 600; }
+.suivi tbody th span { display: block; font-size: .88rem; font-weight: 400; color: var(--texte); }
+.suivi tfoot th, .suivi tfoot td { border-top-color: var(--encre); border-bottom: 1px solid var(--trait); font-weight: 600; }
+
 /* Accueil */
 .classe { padding-top: 40px; }
 .classe h2 { margin-bottom: 14px; }
@@ -100,6 +110,8 @@ a { color: var(--rose-fonce); text-underline-offset: 3px; }
   .reperes { grid-template-columns: repeat(2, 1fr); justify-content: stretch; }
   .module { grid-template-columns: 44px minmax(0, 1fr); column-gap: 10px; }
   .module__num { font-size: 1.45rem; }
+  .suivi th, .suivi td { padding: 12px 6px; }
+  .suivi thead th { letter-spacing: .04em; }
 }
 
 @media (prefers-reduced-motion: reduce) {

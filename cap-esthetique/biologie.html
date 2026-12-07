@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Biologie générale · CAP Esthétique · Syllabus EPEC Gaspard</title>
-  <link rel="stylesheet" href="../style.css?v=3">
+  <link rel="stylesheet" href="../style.css?v=4">
 </head>
 <body>
   <header class="bandeau">
@@ -21,6 +21,7 @@
       <a href="#methodes">Méthodes</a>
       <a href="#supports">Supports</a>
       <a href="#evaluation">Évaluation</a>
+      <a href="#suivi">Suivi des heures</a>
     </nav>
 
     <main>
@@ -181,8 +182,66 @@
         </ul>
       </section>
 
+      <section class="rubrique-bloc" id="suivi">
+        <h2>Suivi des heures</h2>
+        <p>Deux heures par semaine de cours.</p>
+        <table class="suivi">
+          <thead>
+            <tr>
+              <th scope="col">Période</th>
+              <th scope="col">Semaines de cours</th>
+              <th scope="col">Heures prévues</th>
+              <th scope="col">Heures réalisées</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Semestre 1 <span>Du 1<sup>er</sup> septembre 2026 au 18 janvier 2027</span></th>
+              <td>12</td>
+              <td>24 h</td>
+              <td data-realise="semestre1">–</td>
+            </tr>
+            <tr>
+              <th scope="row">Semestre 2 <span>À partir du 19 janvier 2027</span></th>
+              <td>13</td>
+              <td>26 h</td>
+              <td data-realise="semestre2">–</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th scope="row">Année</th>
+              <td>25</td>
+              <td>50 h</td>
+              <td data-realise="total">–</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+
       <p class="pied">Mise à jour : 7 décembre 2026</p>
     </main>
   </div>
+
+  <script src="biologie-heures.js"></script>
+  <script>
+    (function () {
+      var heures = window.HEURES_REALISEES || {};
+      var total = 0;
+      var saisie = false;
+      function ecrire(cle, valeur) {
+        document.querySelector('[data-realise="' + cle + '"]').textContent = String(valeur).replace('.', ',') + ' h';
+      }
+      ['semestre1', 'semestre2'].forEach(function (cle) {
+        var valeur = heures[cle];
+        if (typeof valeur === 'number' && isFinite(valeur)) {
+          ecrire(cle, valeur);
+          total += valeur;
+          saisie = true;
+        }
+      });
+      if (saisie) { ecrire('total', Math.round(total * 100) / 100); }
+    })();
+  </script>
 </body>
 </html>
