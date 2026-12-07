@@ -48,7 +48,7 @@ a { color: var(--rose-fonce); text-underline-offset: 3px; }
 .fil a { color: inherit; }
 
 /* Reperes */
-.reperes { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 16px 32px; margin: 32px 0 0; padding: 20px 0; border-top: 1px solid var(--trait); border-bottom: 1px solid var(--trait); }
+.reperes { display: grid; grid-template-columns: repeat(5, auto); justify-content: space-between; gap: 16px 24px; margin: 32px 0 0; padding: 20px 0; border-top: 1px solid var(--trait); border-bottom: 1px solid var(--trait); }
 .reperes dt { font-size: .74rem; letter-spacing: .1em; text-transform: uppercase; color: var(--doux); }
 .reperes dd { margin: 2px 0 0; font-weight: 600; color: var(--encre); }
 
